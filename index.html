@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fundamental Operations in Mathematics</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <h1>Fundamental Operations in Mathematics</h1>
+    <p>PEMDAS Interactive Tutor</p>
+  </header>
+
+  <div class="controls">
+    <select id="mode">
+      <option value="mcq">Student – MCQ</option>
+      <option value="typed">Student – Step Input</option>
+      <option value="teacher">Teacher Mode</option>
+      <option value="dashboard">Dashboard</option>
+    </select>
+
+    <select id="difficulty">
+      <option value="simple">Simple</option>
+      <option value="medium" selected>Medium</option>
+      <option value="hard">Hard</option>
+    </select>
+
+    <button id="generateBtn">Generate Question</button>
+  </div>
+
+  <div class="manual-input">
+    <input id="expressionInput" placeholder="Enter expression e.g. ÷ 20 + (4 - 2)^2 x 5">
+    <button id="goBtn">Go</button>
+  </div>
+
+  <div id="question"></div>
+
+  <div class="answer-input">
+    <input id="answerInput" placeholder="Input answer">
+    <button id="checkAnswerBtn">Check</button>
+  </div>
+
+  <div class="solution-btn">
+    <button id="solutionBtn">Show Full Solution</button>
+  </div>
+
+  <div id="interaction"></div>
+  <div id="feedback"></div>
+  <div id="steps"></div>
+
+  <div class="keys">
+    Allowed symbols: <strong>x * ÷ / ^ ( ) + -</strong>
+  </div>
+
+  <footer>
+    Developed by Adeoye Adewusi || adeoyeadewusi2020@gmail.com
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
